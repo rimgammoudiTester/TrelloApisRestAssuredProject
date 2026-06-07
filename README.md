@@ -1,2 +1,2 @@
 # TrelloApisRestAssuredProject
-Automation solution (TAS) for the restau Trello apis 
+Automation solution (TAS) for the restful Trello apis 
